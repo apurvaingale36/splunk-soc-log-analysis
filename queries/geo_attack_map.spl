@@ -1,0 +1,5 @@
+index=ssh_logs event_type="Multiple Failed Authentication Attempts"
+| iplocation id.orig_h
+| stats count by Country
+| geom geo_countries featureIdField="Country"
+

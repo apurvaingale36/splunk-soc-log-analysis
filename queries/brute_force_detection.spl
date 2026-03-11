@@ -1,0 +1,5 @@
+index=ssh_logs event_type="Multiple Failed Authentication Attempts"
+| stats count by id.orig_h
+| where count >= 3
+
+

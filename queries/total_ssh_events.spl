@@ -1,0 +1,3 @@
+index=ssh_logs
+| stats count AS total_ssh_events
+

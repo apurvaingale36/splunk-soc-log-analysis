@@ -1,0 +1,3 @@
+index=ssh_logs event_type="Successful SSH Login"
+| stats count AS successful_logins
+

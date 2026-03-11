@@ -1,0 +1,3 @@
+index=ssh_logs event_type="Connection Without Authentication"
+| stats count AS unauthenticated_connections
+
